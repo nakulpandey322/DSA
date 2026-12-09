@@ -1,4 +1,3 @@
-
 public class Main {
     static class Node {
         int data;
