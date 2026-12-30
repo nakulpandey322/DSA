@@ -1,4 +1,5 @@
 
+
 package METHODS;
 
 public class Areaofrectangle {
